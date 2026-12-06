@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="825 40 270 270" width="512" height="512">
+  <defs>
+
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F5FAFD"/>
+      <stop offset="100%" stop-color="#EDF4F9"/>
+    </linearGradient>
+
+    <linearGradient id="boxFrontLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7F4FC"/>
+      <stop offset="55%" stop-color="#C3E1F4"/>
+      <stop offset="100%" stop-color="#9AC8E6"/>
+    </linearGradient>
+
+    <linearGradient id="boxFrontRightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E1F1FB"/>
+      <stop offset="100%" stop-color="#8FC1E2"/>
+    </linearGradient>
+
+    <linearGradient id="innerWallLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60A3D3"/>
+      <stop offset="100%" stop-color="#D4ECFA"/>
+    </linearGradient>
+
+    <linearGradient id="innerWallRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#488BC0"/>
+      <stop offset="100%" stop-color="#B0D6EE"/>
+    </linearGradient>
+
+    <linearGradient id="stepTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#CBE5F6"/>
+    </linearGradient>
+
+    <linearGradient id="stepFrontGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6FBFE"/>
+      <stop offset="55%" stop-color="#D4EBFA"/>
+      <stop offset="100%" stop-color="#9FCBE8"/>
+    </linearGradient>
+
+    <linearGradient id="nozzleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#96C6E6"/>
+      <stop offset="100%" stop-color="#5698CB"/>
+    </linearGradient>
+
+    <linearGradient id="nozzleTipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E3F2FC"/>
+      <stop offset="100%" stop-color="#8EC0E3"/>
+    </linearGradient>
+
+    <clipPath id="flClip"><polygon points="781.06,446.00 781.15,447.11 781.43,448.21 781.90,449.28 782.55,450.33 783.37,451.33 784.36,452.29 785.50,453.18 786.79,454.00 819.70,473.00 826.63,501.00 857.81,519.00 864.74,499.00 927.09,535.00 928.52,535.75 930.06,536.41 931.71,536.98 933.45,537.45 935.26,537.83 937.12,538.10 939.03,538.26 940.95,538.31 940.95,680.31 939.03,680.26 937.12,680.10 935.26,679.83 933.45,679.45 931.71,678.98 930.06,678.41 928.52,677.75 927.09,677.00 786.79,596.00 785.50,595.18 784.36,594.29 783.37,593.33 782.55,592.33 781.90,591.28 781.43,590.21 781.15,589.11 781.06,588.00"/></clipPath>
+    <clipPath id="frClip"><polygon points="940.95,538.31 942.87,538.26 944.77,538.10 946.64,537.83 948.45,537.45 950.18,536.98 951.83,536.41 953.38,535.75 954.80,535.00 1114.15,443.00 1115.44,442.18 1116.59,441.29 1117.58,440.33 1118.40,439.33 1119.05,438.28 1119.52,437.21 1119.80,436.11 1119.89,435.00 1119.89,577.00 1119.80,578.11 1119.52,579.21 1119.05,580.28 1118.40,581.33 1117.58,582.33 1116.59,583.29 1115.44,584.18 1114.15,585.00 954.80,677.00 953.38,677.75 951.83,678.41 950.18,678.98 948.45,679.45 946.64,679.83 944.77,680.10 942.87,680.26 940.95,680.31"/></clipPath>
+    <clipPath id="comp_top_clip"><polygon points="955.67,351.50 957.22,350.85 959.04,350.51 960.96,350.51 962.78,350.85 964.33,351.50 1026.25,387.25 1027.38,388.14 1027.97,389.20 1027.97,390.30 1027.38,391.36 1026.25,392.25 956.48,432.53 954.93,433.18 953.11,433.52 951.20,433.52 949.37,433.18 947.82,432.53 885.90,396.78 884.78,395.89 884.18,394.83 884.18,393.73 884.78,392.67 885.90,391.78"/></clipPath><clipPath id="comp_right_clip"><polygon points="1034.05,396.75 1035.60,396.10 1037.42,395.76 1039.33,395.76 1041.16,396.10 1042.71,396.75 1104.63,432.50 1105.75,433.39 1106.34,434.45 1106.34,435.55 1105.75,436.61 1104.63,437.50 1034.86,477.78 1033.31,478.43 1031.49,478.77 1029.57,478.77 1027.75,478.43 1026.20,477.78 964.28,442.03 963.15,441.14 962.56,440.08 962.56,438.98 963.15,437.92 964.28,437.03"/></clipPath><clipPath id="comp_front_clip"><polygon points="869.45,401.28 871.00,400.63 872.82,400.29 874.74,400.29 876.56,400.63 878.11,401.28 1018.40,482.28 1019.53,483.17 1020.12,484.23 1020.12,485.33 1019.53,486.39 1018.40,487.28 945.28,529.50 943.73,530.15 941.91,530.49 939.99,530.49 938.17,530.15 936.62,529.50 796.32,448.50 795.20,447.61 794.60,446.55 794.60,445.45 795.20,444.39 796.32,443.50"/></clipPath>
+
+  </defs>
+
+  <g id="bico-extrusor" transform="translate(960.00, 188.50) scale(1.250)">
+    <!-- Filamento entrando no topo -->
+    <path d="M 2 -94 C 44 -76, -20 -48, 0 -24"
+          fill="none" stroke="#5A9DCB" stroke-width="5.2" stroke-linecap="round"/>
+
+    <!-- Hastes laterais do carro de impressao -->
+    <line x1="-54" y1="-2" x2="-26" y2="-2" stroke="#112B4A" stroke-width="4.0" stroke-linecap="round"/>
+    <line x1="26" y1="-2" x2="54" y2="-2" stroke="#112B4A" stroke-width="4.0" stroke-linecap="round"/>
+
+    <!-- Bloco principal do extrusor -->
+    <rect x="-26" y="-24" width="26" height="42" rx="2.5" fill="#FFFFFF" stroke="#112B4A" stroke-width="3.8"/>
+    <rect x="0" y="-24" width="26" height="42" rx="2.5" fill="url(#nozzleGrad)" stroke="#112B4A" stroke-width="3.8"/>
+
+    <!-- Porca sextavada / colar do bico -->
+    <rect x="-22" y="18" width="44" height="13" rx="2.5" fill="#D7ECFA" stroke="#112B4A" stroke-width="3.6"/>
+    <line x1="0" y1="18" x2="0" y2="31" stroke="#112B4A" stroke-width="2.6"/>
+
+    <!-- Ponta conica de impressao ampliada em dois tons -->
+    <polygon points="-19,31 19,31 5,70 -5,70" fill="url(#nozzleTipGrad)"/>
+    <polygon points="0,31 19,31 5,70 0,70" fill="#6BAAD6"/>
+    <polygon points="-19,31 19,31 5,70 -5,70" fill="none" stroke="#112B4A" stroke-width="3.6" stroke-linejoin="round"/>
+    <line x1="-12" y1="51" x2="12" y2="51" stroke="#112B4A" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+
+</svg>

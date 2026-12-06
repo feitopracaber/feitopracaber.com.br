@@ -1,0 +1,2 @@
+CairoSVG>=2.7,<3
+fonttools>=4.50,<5

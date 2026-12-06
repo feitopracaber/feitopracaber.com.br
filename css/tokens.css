@@ -1,0 +1,22 @@
+:root {
+  color-scheme: light;
+  --color-white: #fff;
+  --color-ice: #f5fafd;
+  --color-mist: #edf4f9;
+  --color-navy: #112b4a;
+  --color-navy-soft: #1e3c5e;
+  --color-text: #4a647d;
+  --color-blue: #5a9dcb;
+  --color-blue-light: #9ac8e6;
+  --color-line: #dce8f2;
+  --color-line-strong: #c7d9e8;
+  --font-sans: "Nunito", "Avenir Next", Avenir, sans-serif;
+  --container: 1160px;
+  --header-height: 82px;
+  --section-space: clamp(5rem, 10vw, 8.5rem);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --border: 1px solid var(--color-line);
+  --shadow-soft: 0 20px 70px rgb(17 43 74 / 7%);
+}
