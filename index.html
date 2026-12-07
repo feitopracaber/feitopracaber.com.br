@@ -193,16 +193,24 @@
               </div>
               <div class="size-customization">
                 <div class="size-edit-heading">
-                  <div><h4>Personalize as divisões</h4><p>Na planta 2D, selecione um espaço e ajuste a largura da coluna e a profundidade da faixa.</p></div>
+                  <div><h4>Personalize as divisões</h4><p>Selecione um espaço na planta 2D e arraste os sliders para ajustar suas medidas.</p></div>
                   <button class="demo-button" id="show-layout-demo" type="button">Ver demonstração <span aria-hidden="true">↗</span></button>
                 </div>
                 <div class="selected-compartment-editor" id="selected-compartment-editor">
                   <span class="selected-compartment-name" id="selected-compartment-name">Divisão 1 · Coluna 1</span>
                   <div class="selected-compartment-inputs">
-                    <label class="field-group" for="selected-width-cm"><span>Largura da coluna</span><span class="number-control"><input id="selected-width-cm" type="number" min="0.1" step="0.1" inputmode="decimal"><span>cm</span></span></label>
-                    <label class="field-group" for="selected-depth-cm"><span>Profundidade da faixa</span><span class="number-control"><input id="selected-depth-cm" type="number" min="0.1" step="0.1" inputmode="decimal"><span>cm</span></span></label>
+                    <div class="field-group selected-size-control">
+                      <label for="selected-width-range">Largura da coluna</label>
+                      <span class="range-control"><input id="selected-width-range" type="range" min="0.1" max="60" step="0.1" aria-label="Ajustar largura da coluna selecionada"></span>
+                      <span class="number-control"><input id="selected-width-cm" type="number" min="0.1" max="60" step="0.1" inputmode="decimal" aria-label="Largura da coluna em centímetros"><span>cm</span></span>
+                    </div>
+                    <div class="field-group selected-size-control">
+                      <label for="selected-depth-range">Profundidade da faixa</label>
+                      <span class="range-control"><input id="selected-depth-range" type="range" min="0.1" max="60" step="0.1" aria-label="Ajustar profundidade da faixa selecionada"></span>
+                      <span class="number-control"><input id="selected-depth-cm" type="number" min="0.1" max="60" step="0.1" inputmode="decimal" aria-label="Profundidade da faixa em centímetros"><span>cm</span></span>
+                    </div>
                   </div>
-                  <p class="selected-compartment-hint" id="selected-compartment-hint">O ajuste se aplica a todos os espaços alinhados na mesma coluna ou faixa.</p>
+                  <p class="selected-compartment-hint" id="selected-compartment-hint">Arraste para ajustar esta divisão; o espaço restante é redistribuído entre as demais colunas ou faixas.</p>
                   <p class="layout-size-summary" id="layout-size-summary"></p>
                 </div>
                 <p class="size-edit-note" id="layout-demo-status" aria-live="polite">Divisão 1, coluna 1 selecionada. Ajuste abaixo em centímetros.</p>

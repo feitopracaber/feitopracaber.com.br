@@ -98,6 +98,8 @@ export function initConfigurator() {
   const widthLabel = document.querySelector("#diagram-width");
   const depthLabel = document.querySelector("#diagram-depth");
   const selectedCompartmentName = document.querySelector("#selected-compartment-name");
+  const selectedWidthRange = document.querySelector("#selected-width-range");
+  const selectedDepthRange = document.querySelector("#selected-depth-range");
   const selectedWidthInput = document.querySelector("#selected-width-cm");
   const selectedDepthInput = document.querySelector("#selected-depth-cm");
   const selectedCompartmentEditor = document.querySelector("#selected-compartment-editor");
@@ -108,6 +110,9 @@ export function initConfigurator() {
   const lidColorInput = form.elements.namedItem("lidColor");
   const lidTextInput = form.elements.namedItem("lidText");
   const presetSelect = form.elements.namedItem("layoutPreset");
+  if (!(selectedWidthRange instanceof HTMLInputElement) || !(selectedDepthRange instanceof HTMLInputElement)) {
+    throw new Error("Os controles deslizantes das divisões não foram encontrados.");
+  }
   const selectedCell = { row: 0, column: 0 };
   const layout = {
     columnWidthsMm: [...BOX_SPEC_DEFAULTS.columnWidthsMm],
@@ -165,9 +170,15 @@ export function initConfigurator() {
       ? `${selectedColumnName} · Divisão ${selectedCell.row + 1}`
       : `Divisão ${selectedCell.row + 1} · Coluna ${selectedCell.column + 1}`;
     selectedWidthInput.value = (columnWidth / 10).toFixed(1);
-    selectedWidthInput.max = ((totalWidth - (layout.columnWidthsMm.length - 1)) / 10).toFixed(1);
+    selectedWidthRange.value = selectedWidthInput.value;
+    selectedWidthInput.max = selectedWidthRange.max =
+      ((totalWidth - (layout.columnWidthsMm.length - 1)) / 10).toFixed(1);
+    selectedWidthInput.disabled = selectedWidthRange.disabled = layout.columnWidthsMm.length === 1;
     selectedDepthInput.value = (rowDepth / 10).toFixed(1);
-    selectedDepthInput.max = ((totalDepth - (layout.rowDepthsMm.length - 1)) / 10).toFixed(1);
+    selectedDepthRange.value = selectedDepthInput.value;
+    selectedDepthInput.max = selectedDepthRange.max =
+      ((totalDepth - (layout.rowDepthsMm.length - 1)) / 10).toFixed(1);
+    selectedDepthInput.disabled = selectedDepthRange.disabled = layout.rowDepthsMm.length === 1;
     layoutSizeSummary.textContent =
       `Colunas: ${layout.columnWidthsMm.map(formatCentimeters).join(" / ")} cm · Faixas: ${layout.rowDepthsMm.map(formatCentimeters).join(" / ")} cm`;
   }
@@ -320,6 +331,15 @@ export function initConfigurator() {
       numberInput.addEventListener("input", render);
     }
   }
+
+  selectedWidthRange.addEventListener("input", () => {
+    selectedWidthInput.value = selectedWidthRange.value;
+    updateCompartmentSize("columns", selectedWidthRange.value);
+  });
+  selectedDepthRange.addEventListener("input", () => {
+    selectedDepthInput.value = selectedDepthRange.value;
+    updateCompartmentSize("rows", selectedDepthRange.value);
+  });
 
   form.addEventListener("input", (event) => {
     if (

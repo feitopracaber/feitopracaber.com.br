@@ -855,15 +855,20 @@ main {
   gap: 0.7rem;
 }
 
-.selected-compartment-inputs .field-group > span:first-child {
+.selected-compartment-inputs .field-group > label {
   display: block;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.25rem;
   font-size: 0.7rem;
   font-weight: 800;
 }
 
 .selected-compartment-inputs .number-control {
   height: 40px;
+}
+
+.selected-size-control input:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
 }
 
 .selected-compartment-hint,
@@ -1659,6 +1664,10 @@ main {
   .size-edit-heading {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .selected-compartment-inputs {
+    grid-template-columns: 1fr;
   }
 
   .compact-field > label {
